@@ -1,3 +1,41 @@
-body {
-    background-color: red
+.header {
+    align-items: center;
+}
+
+.header li {
+    background-color: black;
+    padding: 0 40px;
+    margin: 0 auto;
+}
+
+.header li a {
+    color: white;
+}
+
+.categoriesNames li {
+    background: red;
+    margin-bottom: 2px;
+    border-radius: 10px;
+}
+
+.categoriesNames li a {
+    color: white;
+    font-size: 13px;
+}
+
+.alertText {
+    border: solid 1px black;
+    border-radius: 10px;
+    padding: 15px;
+}
+
+.alertText p {
+
+    text-align: center;
+    font-size: 18px;
+    font-weight: bold;
+
+    & u {
+        color: red;
+    }
 }
